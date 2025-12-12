@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "372476383371",
+    "project_id": "attendance-21b97",
+    "storage_bucket": "attendance-21b97.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:372476383371:android:4d881ddd39a3e0ff97448e",
+        "android_client_info": {
+          "package_name": "com.example.my_flutter_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQ6k69aluKwaUUYloao9ddwjR00v5fg9E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
