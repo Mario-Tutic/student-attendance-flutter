@@ -9,18 +9,23 @@ This is a Flutter mobile application designed for tracking student attendance. T
 ## Screenshots
 
 ### Home Screens
-![Home 1](screenshots/home1.png)
-![Home 2](screenshots/home2.png)
-![Home 3](screenshots/home3.png)
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="screenshots/home1.png" style="flex: 1 1 calc(33.33% - 10px); max-width: calc(33.33% - 10px);">
+  <img src="screenshots/home2.png" style="flex: 1 1 calc(33.33% - 10px); max-width: calc(33.33% - 10px);">
+  <img src="screenshots/home3.png" style="flex: 1 1 calc(33.33% - 10px); max-width: calc(33.33% - 10px);">
+</div>
 
 ### Login & Register
-![Login](screenshots/login.png)
-![Register](screenshots/register.png)
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="screenshots/login.png" style="flex: 1 1 calc(33.33% - 10px); max-width: calc(33.33% - 10px);">
+  <img src="screenshots/register.png" style="flex: 1 1 calc(33.33% - 10px); max-width: calc(33.33% - 10px);">
+</div>
 
 ### Subjects
-![New Subject](screenshots/newSubject.png)
-![Subject 1](screenshots/subject1.png)
-![Subject 2](screenshots/subject2.png)
-![Subject 3](screenshots/subject3.png)
-![Subject 4](screenshots/subject4.png)
-
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="screenshots/newSubject.png" style="flex: 1 1 calc(33.33% - 10px); max-width: calc(33.33% - 10px);">
+  <img src="screenshots/subject1.png" style="flex: 1 1 calc(33.33% - 10px); max-width: calc(33.33% - 10px);">
+  <img src="screenshots/subject2.png" style="flex: 1 1 calc(33.33% - 10px); max-width: calc(33.33% - 10px);">
+  <img src="screenshots/subject3.png" style="flex: 1 1 calc(33.33% - 10px); max-width: calc(33.33% - 10px);">
+  <img src="screenshots/subject4.png" style="flex: 1 1 calc(33.33% - 10px); max-width: calc(33.33% - 10px);">
+</div>
