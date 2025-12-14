@@ -9,23 +9,32 @@ This is a Flutter mobile application designed for tracking student attendance. T
 ## Screenshots
 
 ### Home Screens
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="screenshots/home1.png" style="flex: 1 1 calc(33.33% - 10px); max-width: calc(33.33% - 10px);">
-  <img src="screenshots/home2.png" style="flex: 1 1 calc(33.33% - 10px); max-width: calc(33.33% - 10px);">
-  <img src="screenshots/home3.png" style="flex: 1 1 calc(33.33% - 10px); max-width: calc(33.33% - 10px);">
-</div>
+<table>
+<tr>
+  <td><img src="screenshots/home1.png" alt="Home1" width="250"/></td>
+  <td><img src="screenshots/home2.png" alt="Home2" width="250"/></td>
+  <td><img src="screenshots/home3.png" alt="Home3" width="250"/></td>
+</tr>
+</table>
 
 ### Login & Register
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="screenshots/login.png" style="flex: 1 1 calc(33.33% - 10px); max-width: calc(33.33% - 10px);">
-  <img src="screenshots/register.png" style="flex: 1 1 calc(33.33% - 10px); max-width: calc(33.33% - 10px);">
-</div>
+<table>
+<tr>
+  <td><img src="screenshots/login.png" alt="Login" width="250"/></td>
+  <td><img src="screenshots/register.png" alt="Register" width="250"/></td>
+</tr>
+</table>
 
 ### Subjects
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="screenshots/newSubject.png" style="flex: 1 1 calc(33.33% - 10px); max-width: calc(33.33% - 10px);">
-  <img src="screenshots/subject1.png" style="flex: 1 1 calc(33.33% - 10px); max-width: calc(33.33% - 10px);">
-  <img src="screenshots/subject2.png" style="flex: 1 1 calc(33.33% - 10px); max-width: calc(33.33% - 10px);">
-  <img src="screenshots/subject3.png" style="flex: 1 1 calc(33.33% - 10px); max-width: calc(33.33% - 10px);">
-  <img src="screenshots/subject4.png" style="flex: 1 1 calc(33.33% - 10px); max-width: calc(33.33% - 10px);">
-</div>
+<table>
+<tr>
+  <td><img src="screenshots/newSubject.png" alt="New Subject" width="250"/></td>
+  <td><img src="screenshots/subject1.png" alt="Subject1" width="250"/></td>
+  <td><img src="screenshots/subject2.png" alt="Subject2" width="250"/></td>
+</tr>
+<tr>
+  <td><img src="screenshots/subject3.png" alt="Subject3" width="250"/></td>
+  <td><img src="screenshots/subject4.png" alt="Subject4" width="250"/></td>
+  <td></td>
+</tr>
+</table>
